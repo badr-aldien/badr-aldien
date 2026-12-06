@@ -1,27 +1,19 @@
-# Hi, I'm Badr 👋
+# Badr Aldien Soliman
 
-Frontend-focused full-stack engineer. I build fast, polished interfaces with React and Next.js, and the Node.js APIs behind them when needed. Based in Egypt.
+I build frontends with React and Next.js, and the Node.js APIs behind them when a project needs one. I'm based in Egypt.
 
-- 🎓 Teaching Assistant at **ITI**, teaching full-stack development (MERN, Next.js)
-- 🏢 Systems Integration Engineer at **Senzo Mall**, building dashboards, data pipelines and CCTV analytics
-- 📱 Building mobile apps with React Native and Expo
-- 🌐 [badrsoliman.com](https://badrsoliman.com) (it's a terminal, type `help`)
+Right now I'm a teaching assistant at ITI, where I help students learn full-stack web development, and a part-time systems integration engineer at Senzo Mall in Hurghada.
 
-## 🛠️ Tech I work with
+## Things I've made
 
-**Frontend:** React · Next.js · TypeScript · Tailwind CSS  
-**Mobile:** React Native · Expo  
-**Backend:** Node.js · Express · Prisma · PostgreSQL · MongoDB · REST APIs  
-**Systems:** Linux (Debian) · Networking · Microsoft 365
+- [badrsoliman.com](https://badrsoliman.com): my portfolio. It looks like a terminal; type `help` to get around.
+- [Saaf](https://saaf-app-demo.vercel.app): a React Native app built with Expo.
+- Senzo sales hub: a Next.js dashboard that pulls sales from the mall's tenant stores into one PostgreSQL database.
+- CCTV people counting: a Node.js service that reads foot traffic from the mall's cameras.
+- Watchpoint: a CLI that writes Jest tests for a file when you save it, and commits once they pass.
 
-## 🚀 What I've built
+## Tools
 
-- **badrsoliman.com:** personal portfolio built as an interactive terminal
-- **Saaf:** React Native / Expo app ([demo](https://saaf-app-demo.vercel.app))
-- **Mall Sales Data Hub:** Next.js dashboard and backend that collect sales from tenant stores into one PostgreSQL database
-- **CCTV People Counting:** Node.js API for automated foot-traffic analytics from on-site cameras
-- **Watchpoint:** CLI that generates Jest tests with AI every time you save, and commits when they pass
+React, Next.js, TypeScript and Tailwind on the frontend. React Native and Expo for mobile. Node.js, Express, Prisma, PostgreSQL and MongoDB on the backend.
 
-## 📫 Find me
-
-[Website](https://badrsoliman.com) · [LinkedIn](https://www.linkedin.com/in/badr-aldien/)
+You can also find me on [LinkedIn](https://www.linkedin.com/in/badr-aldien/).
